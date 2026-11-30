@@ -30,7 +30,7 @@ Lulusan S1 Teknik Informatika dari Universitas Pelita Bangsa (IPK 3.74) dengan p
 |---|---|---|
 | [Analisis Sentimen IndoBERT](https://github.com/Dikaisa/Analisis-Sentimen-terhadap-Kericuhan-Demonstrasi-RKUHAP-DPR-RI-2025-Menggunakan-IndoBERT) | Skripsi: klasifikasi sentimen opini publik terhadap demonstrasi 2025 menggunakan model IndoBERT | Python, Transformers, Pandas |
 | [Production Monitoring Dashboard](https://github.com/Dikaisa/production_monitoring_dashboard) | Template input, rekap otomatis, dashboard Excel, dan analisis tren pencapaian, NG, serta kekurangan stok lini manufaktur (data simulasi) | Excel, Python, SQL, Pandas |
-
+| [E-Commerce Data Analysis & Dashboard](https://github.com/Dikaisa/ecommerce-data-analysis) | Analisis end-to-end 96.203 pesanan e-commerce (2017–2018): kategori terlaris, tren bulanan, dampak keterlambatan pengiriman ke skor review, RFM, dan dashboard Streamlit | Python, Pandas, Seaborn, Streamlit |
 ---
 
 ## 🏅 Sertifikat
