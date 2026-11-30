@@ -35,6 +35,7 @@ Lulusan S1 Teknik Informatika dari Universitas Pelita Bangsa (IPK 3.74) dengan p
 
 ## 🏅 Sertifikat
 
+- Dicoding : Belajar Fundamental Analisis Data
 - Kaggle Learn: Python
 - Kaggle Learn: Pandas
 - Bootcamp Data Science & Machine Learning, Dibimbing.id *(on progress)*
